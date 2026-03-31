@@ -7,7 +7,7 @@
 ## 👨‍💻 Sobre mim
 
 - 🎓 Estudante de Tecnologia / Análise e desenvolvimento de sistemas
-- 💻 Atualmente focando em **HTML, CSS, Dadosl, PYTHON e JavaScript**
+- 💻 Atualmente focando em **HTML, CSS, Dados, PYTHON e JavaScript**
 - 🚀 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades
 - 💡 Gosto de resolver problemas através de código e criar interfaces web
 - 📚 Atualmente trabalhando em projetos acadêmicos e pessoais para expandir meu portfólio
